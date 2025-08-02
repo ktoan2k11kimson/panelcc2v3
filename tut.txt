@@ -1,0 +1,104 @@
+
+🇻🇳 Tiếng Việt
+🚀 Mình là Quản Trị Viên của @tretraunetwork 🚀
+💥 Hôm nay, mình sẽ giới thiệu đến anh em Panel Saxios Reborn – phiên bản được làm lại từ Saxios, vì thấy rất nhiều người thích nó! 💥
+⚠ Một số lưu ý trước khi sử dụng! ⚠
+🔹 Tất cả các Script DDoS trên Panel đều là Script Free, được lấy từ các hội nhóm trên Telegram, GitHub. Nếu có ai thấy script của mình bị sử dụng, thì bỏ qua nhé! 😆
+🔹 Nếu có bất kỳ vấn đề gì, hãy liên hệ mình qua Telegram: t.me/phuvanduc. Đừng vội phốt hay trách móc, inbox mình là được! 💬
+🛠 Hướng dẫn Cài đặt Lệnh 🛠
+📌 npm install set-cookie-parser
+📌 npm install user-agents
+📌 npm install colors
+📌 npm install socks
+📌 npm install gradient-string
+📌 npm install hpack
+📌 npm install minimist
+📌 npm install axios
+📌 npm install cheerio
+🔥 Chúc anh em sử dụng vui vẻ! 🔥
+🇺🇸 English (Tiếng Anh)
+🚀 I am the Founder of @tretraunetwork 🚀
+💥 Today, I will introduce you to the Saxios Reborn Panel – a remake of Saxios, since many people love it! 💥
+⚠ Some Notes Before Using! ⚠
+🔹 All DDoS scripts on this panel are free scripts from Telegram and GitHub. If the original creators see their scripts here, please understand! 😆
+🔹 If you have any issues, contact me on Telegram: t.me/phuvanduc. Don’t rush to expose or complain—just inbox me! 💬
+🛠 Setup Commands Guide 🛠
+📌 npm install set-cookie-parser
+📌 npm install user-agents
+📌 npm install colors
+📌 npm install socks
+📌 npm install gradient-string
+📌 npm install hpack
+📌 npm install minimist
+📌 npm install axios
+📌 npm install cheerio
+🔥 Enjoy using it! 🔥
+🇪🇸 Español (Tiếng Tây Ban Nha)
+🚀 Soy el fundador de @tretraunetwork 🚀
+💥 Hoy les presento el Panel Saxios Reborn, una versión renovada de Saxios, ¡porque a muchos les encanta! 💥
+⚠ Algunas notas antes de usarlo ⚠
+🔹 Todos los scripts DDoS en este panel son gratuitos y provienen de Telegram y GitHub. Si los creadores originales ven sus scripts aquí, ¡compréndanlo! 😆
+🔹 Si tienes algún problema, contáctame en Telegram: t.me/phuvanduc. ¡No te apresures a quejarte, solo envíame un mensaje! 💬
+🛠 Guía de instalación de comandos 🛠
+📌 npm install set-cookie-parser
+📌 npm install user-agents
+📌 npm install colors
+📌 npm install socks
+📌 npm install gradient-string
+📌 npm install hpack
+📌 npm install minimist
+📌 npm install axios
+📌 npm install cheerio
+🔥 ¡Disfrútalo! 🔥
+🇫🇷 Français (Tiếng Pháp)
+🚀 Je suis le fondateur de @tretraunetwork 🚀
+💥 Aujourd'hui, je vous présente le Saxios Reborn Panel, une version remaniée de Saxios, car beaucoup l'adorent ! 💥
+⚠ Quelques remarques avant de l'utiliser ! ⚠
+🔹 Tous les scripts DDoS sur ce panel sont gratuits et proviennent de Telegram et GitHub. Si les créateurs originaux voient leurs scripts ici, comprenez-le ! 😆
+🔹 Si vous rencontrez un problème, contactez-moi sur Telegram : t.me/phuvanduc. Ne vous précipitez pas pour vous plaindre, envoyez-moi simplement un message ! 💬
+🛠 Guide d'installation des commandes 🛠
+📌 npm install set-cookie-parser
+📌 npm install user-agents
+📌 npm install colors
+📌 npm install socks
+📌 npm install gradient-string
+📌 npm install hpack
+📌 npm install minimist
+📌 npm install axios
+📌 npm install cheerio
+🔥 Profitez-en ! 🔥
+🇨🇳 中文 (Tiếng Trung - Giản thể)
+🚀 我是 @tretraunetwork 的创始人 🚀
+💥 今天，我向大家介绍 Saxios Reborn 面板，它是 Saxios 的重制版，因为很多人都喜欢它！💥
+⚠ 使用前注意事项！ ⚠
+🔹 本面板上的所有 DDoS 脚本均来自 Telegram 和 GitHub，且完全免费。如果原作者看到自己的脚本被使用，请理解！😆
+🔹 如果遇到任何问题，请通过 Telegram 联系我：t.me/phuvanduc。不要急于抱怨或曝光，直接私信我！💬
+🛠 安装命令指南 🛠
+📌 npm install set-cookie-parser
+📌 npm install user-agents
+📌 npm install colors
+📌 npm install socks
+📌 npm install gradient-string
+📌 npm install hpack
+📌 npm install minimist
+📌 npm install axios
+📌 npm install cheerio
+🔥 尽情使用吧！ 🔥
+🇸🇦 العربية (Tiếng Ả Rập)
+🚀 أنا مؤسس @tretraunetwork 🚀
+💥 اليوم، أقدم لكم لوحة Saxios Reborn، وهي نسخة معاد تصميمها من Saxios لأن الكثيرين يحبونها! 💥
+⚠ بعض الملاحظات قبل الاستخدام! ⚠
+🔹 جميع سكريبتات DDoS الموجودة على هذه اللوحة مجانية ومأخوذة من Telegram و GitHub. إذا رأى المبدعون الأصليون سكريبتاتهم هنا، نرجو تفهم ذلك! 😆
+🔹 إذا واجهت أي مشاكل، يمكنك التواصل معي عبر Telegram: t.me/phuvanduc. لا تتسرع في الشكوى أو الانتقاد—فقط أرسل لي رسالة! 💬
+🛠 دليل تثبيت الأوامر 🛠
+📌 npm install set-cookie-parser
+📌 npm install user-agents
+📌 npm install colors
+📌 npm install socks
+📌 npm install gradient-string
+📌 npm install hpack
+📌 npm install minimist
+📌 npm install axios
+📌 npm install cheerio
+🔥 استمتع باستخدامه! 🔥
+

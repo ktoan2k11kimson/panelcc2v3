@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "axios": "^1.11.0",
+    "cheerio": "^1.1.2",
+    "colors": "^1.4.0",
+    "fake-useragent": "^1.0.1",
+    "gradient-string": "^3.0.0",
+    "hpack": "^1.0.0",
+    "minimist": "^1.2.8",
+    "random-ua": "^0.0.6",
+    "set-cookie-parser": "^2.7.1",
+    "socks": "^2.8.6",
+    "user-agents": "^1.1.617"
+  }
+}
